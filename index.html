@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>McDonald's Order</title>
+
+  <style>
+    body {
+      font-family: arial, sans-serif;
+      background: #f2f2f2;
+    }
+
+    header {
+      background: #d32f2f;
+      color: white;
+      padding: 12px 20px;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .header-content img {
+      width: 50px;
+    }
+
+    .header-content {
+      display: flex;
+      flex-direction: column;
+      /* stack logo, h1, h2 vertically */
+      align-items: center;
+      /* center horizontally */
+      text-align: center;
+      /* center text */
+      gap: 5px;
+    }
+
+
+    .container {
+      width: 700px;
+      margin: 30px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border: 1px solid #ddd;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+
+    .item-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .item img {
+      width: 80px;
+    }
+
+    .add-btn {
+      padding: 10px 28px;
+      font-size: 16px;
+      font-weight: 700;
+      background: #FFC72C;
+      color: #292929;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .add-btn:hover {
+      background: #ffb300;
+      transform: scale(1.05);
+    }
+
+    .add-btn:active {
+      transform: scale(0.98);
+    }
+
+    .add-btn.added {
+      background: #d32f2f;
+      color: white;
+    }
+
+    .result {
+      margin-top: 15px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    header h1 {
+      margin: 5px 0 0;
+    }
+
+    header h2 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: normal;
+    }
+
+    .order-section {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .place-order-btn {
+      padding: 14px 50px;
+      font-size: 18px;
+      font-weight: 700;
+      background: #FFC72C;
+      color: #292929;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .place-order-btn:hover {
+      background: #ffb300;
+      transform: scale(1.05);
+    }
+
+    .place-order-btn:active {
+      transform: scale(0.98);
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="header-content">
+      <img src="MCDONALSLOGO.png" alt="McDonald's Logo">
+      <h1>McDonald's</h1>
+      <h2>Place Your Order</h2>
+    </div>
+  </header>
+
+
+  <div class="container">
+
+    <div class="item">
+      <div class="item-left">
+        <img src="burger.png">
+        <label>Burger – ₹120</label>
+      </div>
+      <button class="add-btn" data-item="burger" data-price="120">Add</button>
+    </div>
+
+    <div class="item">
+      <div class="item-left">
+        <img src="fries.png">
+        <label>Fries – ₹80</label>
+      </div>
+      <button class="add-btn" data-item="fries" data-price="80">Add</button>
+    </div>
+
+    <div class="item">
+      <div class="item-left">
+        <img src="cookie.png">
+        <label>Cookie – ₹60</label>
+      </div>
+      <button class="add-btn" data-item="cookie" data-price="60">Add</button>
+    </div>
+
+    <div class="item">
+      <div class="item-left">
+        <img src="coffee.png">
+        <label>Coffee – ₹150</label>
+      </div>
+      <button class="add-btn" data-item="coffee" data-price="150">Add</button>
+    </div>
+
+    <div class="cart-summary" id="cartSummary"></div>
+
+    <div class="result" id="output"></div>
+
+    <div class="order-section">
+      <button class="place-order-btn" id="placeOrderBtn">Place Order</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
